@@ -1,0 +1,30 @@
+[
+  {
+    "user_id": "u_genz_male",
+    "name": "Aarav (Gen-Z M)",
+    "gender": "male",
+    "age_group": "genz",
+    "persona_key": "genz_male"
+  },
+  {
+    "user_id": "u_genz_female",
+    "name": "Anaya (Gen-Z F)",
+    "gender": "female",
+    "age_group": "genz",
+    "persona_key": "genz_female"
+  },
+  {
+    "user_id": "u_millennial_male",
+    "name": "Rohan (Millennial M)",
+    "gender": "male",
+    "age_group": "millennial",
+    "persona_key": "millennial_male"
+  },
+  {
+    "user_id": "u_millennial_female",
+    "name": "Priya (Millennial F)",
+    "gender": "female",
+    "age_group": "millennial",
+    "persona_key": "millennial_female"
+  }
+]
